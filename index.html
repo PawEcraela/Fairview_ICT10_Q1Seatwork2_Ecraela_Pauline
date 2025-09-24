@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PolkiDots Info!!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+  <style>
+    body {
+      background: #c0cace; 
+      font-family: "Varela Round", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 0;
+      color: #2f4156;
+    }
+
+    .container {
+      width: 700px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      background: #ecece7;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .card h1 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #2f4156;
+    }
+
+    .card p {
+      text-align: center;
+      margin: 5px 0;
+      font-size: 16px;
+      color: #2f4156;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 20px;
+      color: #2f4156;
+      border-bottom: 2px solid #d1ccc4;
+      padding-bottom: 4px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;       /* I placed this so it can look cleaner by removing the default padding of ul */
+    }
+
+    li {
+      background: #e9e8e0;
+      margin: 6px 0;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- I made a lot of cards so it looks nicer and organized-->
+    <div class="card">
+      <h1 id="brand_header"></h1>
+      <p id="slogan"></p>
+      <p id="tagline"></p>
+    </div>
+
+    <div class="card">
+      <h2>About PolkiDots</h2>
+      <ul id="brand_info_list"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Products</h2>
+      <ul id="product_list"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Product Prices</h2>
+      <ul id="price_list"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Care Instructions</h2>
+      <ul id="care_list"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Common Allergens</h2>
+      <ul id="allergen_list"></ul>
+    </div>
+
+  </div>
+
+  <!-- link to python file -->
+  <py-script src="main.py"></py-script>
+</body>
+</html>
